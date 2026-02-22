@@ -1,0 +1,5 @@
+Model,Accuracy,Best_Model
+Random Forest,0.8,False
+Gradient Boosting,0.7555555555555555,False
+SVM,0.7555555555555555,False
+Logistic Regression,0.8222222222222222,True
